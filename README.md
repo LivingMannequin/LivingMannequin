@@ -12,4 +12,4 @@ still a wip
 
 <p align="center"
   
-  [rentry (also wip)](https://rentry.co/L1vingMannequin)
+  [rentry](https://rentry.co/grifrs-crib)
