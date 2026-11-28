@@ -16,4 +16,4 @@ still a wip
 
 <p align="center"
   
-  [rentry](https://rentry.co/grifrs-crib)
+  [straw](https://stupidburgerboy.straw.page/)
