@@ -4,7 +4,7 @@ still a wip
   
   <p align="center"
   
-![](https://files.catbox.moe/dnkbjs.gif)
+![](https://i.pinimg.com/736x/32/2a/a8/322aa891acc76dde642113fe63fd25d0.jpg)
  
 <p align="center"
 
