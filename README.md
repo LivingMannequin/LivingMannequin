@@ -19,4 +19,4 @@ art above made by me
 
 <p align="center"
   
-  [straw](https://stupidburgerboy.straw.page/)
+  [straw](https://telamonsstraw.straw.page/)
