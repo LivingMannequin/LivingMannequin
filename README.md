@@ -9,5 +9,7 @@
 <p align="center">${\textsf{\color{#BD5633}  𝓘 𝓵𝓲𝓴𝓮 𝓫𝓾𝓻𝓰𝓮𝓻𝓼 𝓪𝓷𝓭 𝓣𝓮𝓵𝓪𝓶𝓸𝓷 𝓸𝓫𝓿𝓲𝓸𝓾𝓼𝓵𝔂  }}$
 
 <p align="center">${\textsf{\color{#A83D31} 𝓐𝓻𝓽 𝓪𝓫𝓸𝓿𝓮 𝓶𝓪𝓭𝓮 𝓫𝔂 𝓜𝓮  }}$
+
+<p align="center"
   
   [straw](https://telamonsstraw.straw.page/)
