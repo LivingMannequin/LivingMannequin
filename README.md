@@ -1,18 +1,21 @@
-<p align="center"
-
-DNC OR I WILL SKIN YOU ALIVE
-
-<p align="center"
-  
-still a wip
-  
   <p align="center"
   
-![](https://i.pinimg.com/736x/32/2a/a8/322aa891acc76dde642113fe63fd25d0.jpg)
- 
+![](https://files.catbox.moe/yurxtc.png)
+
 <p align="center"
 
-  come back later
+call me SEAN or TELAMON
+<p align="center"
+  
+idrc
+
+<p align="center"
+
+i like burgers and telamon obviously 
+
+<p align="center"
+
+art above made by me 
 
 <p align="center"
   
